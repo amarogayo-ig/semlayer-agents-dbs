@@ -1,6 +1,6 @@
 # Token-Aware Semantic Pruning Layer
 
-Code accompanying the paper: **"Recall Is Not Enough: Token-Centric Metrics for Agentic Schema Access"** (aiDM 2026).
+Code for the pruning prototype, accompanying the paper: **"Recall Is Not Enough: Token-Centric Metrics for Agentic Schema Access"** (aiDM 2026). Note that code for setting up the environment is not included, as it is proprietary.
 
 ## Overview
 
